@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "include": ["vite.renderer.config.mts", "./vite.preload.config.ts", "./vite.main.config.ts", "./forge.config.ts", "./src/main.ts", "./src/preload.ts", "./forge.env.d.ts"],
+  "compilerOptions": {
+    "module": "es2022",
+    "moduleResolution": "bundler",
+    "composite": true
+  },
+}

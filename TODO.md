@@ -1,0 +1,88 @@
+# TODO
+
+- [ ] Basics
+  - [ ] Regions
+  - [ ] Locations
+  - [ ] Items
+  - [ ] Requirements
+- [ ] Multiworld Selector / Sessions
+- [ ] Multiple Game Tracking
+- [ ] Difficulties
+- [ ] Quests
+- [ ] Tracker
+- [ ] Progressive Items
+- [ ] Shop
+- [ ] Game Options View
+  - [ ] Indicator for when changed from last view
+- [ ] Filtering
+- [ ] Deathlink
+  - [ ] Flashbang, to interrupt game
+  - [ ] Global Hotkey
+- [ ] Save File Editing / Game Connector
+- [ ] Game Overlay & Game Detection
+
+## Views
+
+- [ ] Home {index.tsx}
+  - [ ] Play (SessionList)
+  - [ ] Manage
+- [ ] SessionList {sessions.tsx}
+  - [ ] MultiWorld List (Play)
+  - [ ] New MultiWorld (Play)
+- [ ] Play {play.tsx}
+  - [ ] Status Bar
+    - [ ] Game Drawer
+      - [ ] Home
+      - [ ] Game List
+      - [ ] Add Game
+    - [ ] Connection
+    - [ ] Statistics
+      - [ ] Items Gotten
+      - [ ] In Logic
+      - [ ] Checked Locations of total
+    - [ ] Dropdown Menu
+      - [ ] Slow Release
+  - [ ] Tabs
+    - [ ] Archipelago Chat / Log
+    - [ ] Hints
+    - [ ] Tracker
+      - [ ] Game Options View
+      - [ ] Maps
+      - [ ] Items
+      - [ ] Locations
+      - [ ] Quests
+      - [ ] Shops
+- [ ] Manage {manage.tsx}
+  - [ ] Import
+  - [ ] Edit Existing
+  - [ ] Create
+- [ ] Editor {editor.tsx}
+  - [ ] Tabs
+    - [ ] General
+    - [ ] Items
+    - [ ] Regions
+    - [ ] Locations
+    - [ ] Tracker
+      - [ ] Maps
+      - [ ] Game Options Viewer
+    - [ ] Quests
+    - [ ] Shops
+  - [ ] ...
+  - [ ] ...
+  - [ ] ...
+  - [ ] ...
+  - [ ] ...
+- [ ] Settings {settings.tsx}
+  - [ ] Color Scheme (Dark/Light/System)
+  - [ ] Deathlink Global Bind
+
+## Indicator Colors
+
+- Red - Not in logic
+- Gray - All checks cleared
+- Yellow - Technically possible, out of logic
+- Green - In Logic
+  - Purple - Hinted Important
+  - Cyan - Hinted Neutral
+- Orange - Hinted Avoid
+- Blue - ?
